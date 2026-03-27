@@ -37,7 +37,7 @@ const Footer = () => {
                    
                     <div class="footer-col">
                         <h3>Contact</h3>
-                        <p>Email: contact@agentbridge.com</p>
+                        <p>Email: contact@agentbridgegroup.com</p>
                         {/* <p>Phone: +1 234 567 890</p> */}
                     </div>
 
