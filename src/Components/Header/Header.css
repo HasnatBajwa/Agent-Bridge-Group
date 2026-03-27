@@ -1,0 +1,35 @@
+.header-container .inner-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 2000px;
+    padding: 10px;
+}
+
+.header-left .main-logo {
+    width: 100%;
+    max-width: 200px;
+}
+
+.header-right {
+    width: 60%;
+    text-align: right;
+}
+
+.header-left {
+    width: 35%;
+
+}
+
+
+.link {
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 1.15em;
+    color: white;
+    font-weight: 700;
+    background-color: #1FA3A1;
+    padding: 10px 20px;
+    border-radius: 5px;
+}

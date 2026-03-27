@@ -1,0 +1,73 @@
+.homepage-main {
+    display: block;
+    max-width: 2000px;
+    padding: 10px auto;
+}
+
+.paragraph {
+    text-align: center;
+    font-size: 1.5em;
+}
+
+.large-txt {
+
+    font-size: 2em;
+    font-weight: 700;
+}
+
+.gradient {
+    background: linear-gradient(90deg, #2473AC, #1EA2A1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.banner {
+    display: block;
+    margin: 0 auto;
+}
+
+.title {
+    text-align: center;
+    font-size: 1.15em;
+}
+
+.title-main {
+    text-align: center;
+}
+
+.steps-txt {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+.steps-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.col {
+    width: 30%;
+    margin: 0 1em;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    margin: 20px auto;
+    /* Equal height */
+    height: 150px;
+    /* set as needed */
+
+}
+
+.card:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
